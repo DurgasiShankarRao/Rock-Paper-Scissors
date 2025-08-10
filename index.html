@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rock-Paper-Scissors Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Rock Paper Scissors</h1>
+
+  <div class="choices">
+    <div class="choice" id="rock"><img src="images/rock.png" alt="rock" /></div>
+    <div class="choice" id="paper"><img src="images/paper.png" alt="paper" /></div>
+    <div class="choice" id="scissors"><img src="images/scissor.jpg" alt="scissors" /></div>
+  </div>
+
+  <div class="score-board">
+    <div class="score">
+      <p id="user-score">0</p>
+      <p>YOU</p>
+    </div>
+    <div class="score">
+      <p id="AI-score">0</p>
+      <p>AI</p>
+    </div>
+  </div>
+
+  <div class="message-container">
+    <p id="mesg" class="message">Play your move</p>
+  </div>
+
+  <!-- ✅ Sounds -->
+  <audio id="win-sound" src="sounds/win.mp3" preload="auto"></audio>
+  <audio id="lose-sound" src="sounds/lose.wav" preload="auto"></audio>
+  <audio id="draw-sound" src="sounds/draw.wav" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

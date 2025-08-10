@@ -1,0 +1,136 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+body {
+  background-color: white;
+  color: black;
+  font-family: sans-serif;
+}
+
+h1 {
+  background-color: steelblue;
+  color: whitesmoke;
+  height: 100px;
+  line-height: 5rem;
+  font-size: 60px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 900;
+  position: relative;
+}
+
+.choice {
+  height: 130px;
+  width: 130px;
+  display: flex;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.choice:hover {
+  cursor: pointer;
+  opacity: 0.85;
+  transform: scale(0.95);
+}
+
+img {
+  height: 120px;
+  width: 120px;
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin: 3rem 1rem;
+  flex-wrap: wrap;
+}
+
+.score-board {
+  display: flex;
+  justify-content: center;
+  font-size: x-large;
+  gap: 10rem;
+  flex-wrap: wrap;
+}
+
+.score p {
+  margin: 0.5rem 0;
+}
+
+#user-score,
+#AI-score {
+  font-size: 2.5rem;
+  margin: 1rem;
+  transition: transform 0.2s;
+}
+
+.animate-score {
+  transform: scale(1.4);
+}
+
+.message-container {
+  margin-top: 2rem;
+}
+
+.message {
+  font-size: 1.3rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 1rem;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: black;
+  color: beige;
+  display: inline-block;
+  max-width: 90%;
+}
+
+/* ✅ Result Colors */
+.result-win {
+  color: darkgreen !important;
+}
+.result-lose {
+  color: red !important;
+}
+.result-draw {
+  color: goldenrod !important;
+}
+
+/* ✅ Play Again */
+#play-again-btn {
+  margin-top: 2rem;
+  padding: 0.7rem 2rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: steelblue;
+  color: white;
+}
+
+/* ✅ Mobile Responsive */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+    height: 80px;
+    line-height: 80px;
+  }
+
+  .choices {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .score-board {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  #user-score,
+  #AI-score {
+    font-size: 2rem;
+  }
+}
